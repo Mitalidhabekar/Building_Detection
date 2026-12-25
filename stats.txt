@@ -1,0 +1,8 @@
+images = 688 *4*256*256
+
+Class feature statistics:
+features = 1828
+features per image = [min = 1, mean = 2.66, max = 20]
+classes = 1
+cls name                                  cls value     images   features    min size   mean size    max size
+1                                                 1        688       1828        0.00        0.00        0.00

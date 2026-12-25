@@ -1,0 +1,114 @@
+{
+  "Version" : 1,
+  "NumBands" : 4,
+  "TileSizeX" : 256,
+  "TileSizeY" : 256,
+  "NumClasses" : 1,
+  "NumTiles" : 688,
+  "NumTilesAsDouble" : 688,
+  "NextTileIndex" : 1239,
+  "OutputFeatures" : true,
+  "MetaDataMode" : "PASCAL_VOC_rectangles",
+  "MinCellSize" : {
+    "x" : 4.7491187852498856e-06,
+    "y" : 4.5170281725596951e-06,
+    "spatialReference" : {
+      "wkid" : 4326,
+      "latestWkid" : 4326
+    }
+  },
+  "MaxCellSize" : {
+    "x" : 4.7491187852498856e-06,
+    "y" : 4.5170281725596951e-06,
+    "spatialReference" : {
+      "wkid" : 4326,
+      "latestWkid" : 4326
+    }
+  },
+  "Classes" : [
+    {
+      "ClassValue" : 1,
+      "ClassName" : "1",
+      "Color" : [
+        41,
+        35,
+        190
+      ]
+    }
+  ],
+  "FeatureStats" : {
+    "NumClasses" : 1,
+    "NumImagesTotal" : 688,
+    "NumFeaturesTotal" : 1828,
+    "NumImagesPerClass" : [
+      688
+    ],
+    "NumFeaturesPerClass" : [
+      1828
+    ],
+    "NumFeaturesPerImage" : {
+      "Min" : 1,
+      "Max" : 20,
+      "Mean" : 2.6569767441860463,
+      "Sum" : 1828,
+      "Count" : 688
+    },
+    "FeatureAreaPerClass" : [
+      {
+        "Min" : 2.2337453551822417e-13,
+        "Max" : 2.9810691698069506e-07,
+        "Mean" : 2.658378854248336e-08,
+        "Sum" : 4.8595165455659581e-05,
+        "Count" : 1828
+      }
+    ]
+  },
+  "InputRastersProps" : {
+    "RasterCount" : 1,
+    "SensorName" : "MultiSpectral",
+    "BandNames" : [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "BandStatsState" : [
+    {
+      "Min" : 195,
+      "Max" : 787,
+      "Mean" : 0,
+      "StdDev" : 0,
+      "M1" : 317.12555484477508,
+      "M2" : 30136803904.179501,
+      "Num" : 44741117
+    },
+    {
+      "Min" : 157,
+      "Max" : 1409,
+      "Mean" : 0,
+      "StdDev" : 0,
+      "M1" : 391.59336010766117,
+      "M2" : 126103269480.76598,
+      "Num" : 44741117
+    },
+    {
+      "Min" : 37,
+      "Max" : 1285,
+      "Mean" : 0,
+      "StdDev" : 0,
+      "M1" : 240.39643281592629,
+      "M2" : 144908564492.79822,
+      "Num" : 44741117
+    },
+    {
+      "Min" : 19,
+      "Max" : 1950,
+      "Mean" : 0,
+      "StdDev" : 0,
+      "M1" : 311.01067659978173,
+      "M2" : 418800841140.96942,
+      "Num" : 44741117
+    }
+  ]
+}

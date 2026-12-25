@@ -1,0 +1,76 @@
+{
+  "ImageHeight" : 256,
+  "ImageWidth" : 256,
+  "MetaDataMode" : "PASCAL_VOC_rectangles",
+  "BlackenAroundFeature" : false,
+  "IsMultidimensional" : false,
+  "CropTileMode" : "Fixed_Size",
+  "ImageSpaceUsed" : "MAP_SPACE",
+  "MinCellSize" : {
+    "x" : 4.7491187852498856e-06,
+    "y" : 4.5170281725596951e-06,
+    "spatialReference" : {
+      "wkid" : 4326,
+      "latestWkid" : 4326
+    }
+  },
+  "MaxCellSize" : {
+    "x" : 4.7491187852498856e-06,
+    "y" : 4.5170281725596951e-06,
+    "spatialReference" : {
+      "wkid" : 4326,
+      "latestWkid" : 4326
+    }
+  },
+  "Classes" : [
+    {
+      "Value" : 1,
+      "Name" : "1",
+      "Color" : [
+        41,
+        35,
+        190
+      ]
+    }
+  ],
+  "InputRastersProps" : {
+    "RasterCount" : 1,
+    "SensorName" : "MultiSpectral",
+    "BandNames" : [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "AllTilesStats" : [
+    {
+      "BandName" : "",
+      "Min" : 195,
+      "Max" : 787,
+      "Mean" : 317.12555484477508,
+      "StdDev" : 25.95345554774519
+    },
+    {
+      "BandName" : "",
+      "Min" : 157,
+      "Max" : 1409,
+      "Mean" : 391.59336010766117,
+      "StdDev" : 53.089638358410518
+    },
+    {
+      "BandName" : "",
+      "Min" : 37,
+      "Max" : 1285,
+      "Mean" : 240.39643281592629,
+      "StdDev" : 56.910659809544384
+    },
+    {
+      "BandName" : "",
+      "Min" : 19,
+      "Max" : 1950,
+      "Mean" : 311.01067659978173,
+      "StdDev" : 96.749864682607338
+    }
+  ]
+}
